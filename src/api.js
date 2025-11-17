@@ -6,7 +6,7 @@ export async function searchAutocomplete(query) {
     return []
   }
 
-  const url = `${API_BASE_URL}/v2/autocomplete?q=${encodeURIComponent(query)}`
+  const url = `${API_BASE_URL}/v2/queries/suggestions?q=${encodeURIComponent(query)}`
   
   try {
     const response = await fetch(url, {
@@ -22,7 +22,7 @@ export async function searchAutocomplete(query) {
     }
 
     const data = await response.json()
-    return data.data || []
+    return data.data?.hits || []
   } catch (error) {
     console.error('Search error:', error)
     throw error
