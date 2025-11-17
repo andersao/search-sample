@@ -1,0 +1,42 @@
+.app {
+  width: 100%;
+  max-width: 428px;
+  margin: 0 auto;
+  background: white;
+  min-height: 100vh;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.phone-container {
+  width: 100%;
+  background: white;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  background: white;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.status-icons {
+  display: flex;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.search-container {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .app {
+    max-width: 100%;
+    box-shadow: none;
+  }
+}
+
